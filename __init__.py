@@ -16,7 +16,7 @@ app = Flask(__name__)
 LOG = deque()
 
 API_KEYS = deque([
-    "fJYbdfJLxdUunNoYXIyu",        # sizanic          //   12/01/2027 12:14
+    "ZRXPPETX7GS5G58D4G2G",        # sizanic          //   12/01/2027 12:14
     "9KE357K9LPFH8RH9CQLD",        # vPasteStream     //   05/01/2027 19:34
     "6GTQ4LBGFAS5MMN2E3FX",        # shansblock       //   12/01/2027 12:16
     "88BF9J6M56BGAYMB8RJW",        # sizanicinfo      //   29/01/2027 20:29
