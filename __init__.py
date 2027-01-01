@@ -21,7 +21,7 @@ API_KEYS = deque([
     "6GTQ4LBGFAS5MMN2E3FX",        # shansblock       //   12/01/2027 12:16
     "88BF9J6M56BGAYMB8RJW",        # sizanicinfo      //   29/01/2027 20:29
     "O09w4UKw82aMLPUruBu1",        # iosShanStream    //   06/09/2026 23:14
-    "IyQcOnYy23RHbJU6XUH7"         # clyrkakenta      //   29/01/2027 20:33 (shanbox.iza)
+    "KXJHRAWQL755QTBTN5L8"         # clyrkakenta      //   29/01/2027 20:33 (shanbox.iza)
 ])
 last_request_time = 0
 
