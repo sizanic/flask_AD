@@ -20,7 +20,7 @@ API_KEYS = deque([
     "EJZ8LJTHTX3R3T4KXRJF",        # vPasteStream     //   05/01/2027 19:34
     "E67Y4NC83CFEHW4FHLGT",        # shansblock       //   12/01/2027 12:16
     "W2HZFRDRF5Z3867J8APW",        # sizanicinfo      //   29/01/2027 20:29
-    "O09w4UKw82aMLPUruBu1",        # iosShanStream    //   06/09/2026 23:14
+    "O09w4UKw82aMLPUruBu1",        # iosShanStream    //   31/01/2027 18:12
     "KXJHRAWQL755QTBTN5L8"         # clyrkakenta      //   29/01/2027 20:33 (shanbox.iza)
 ])
 last_request_time = 0
@@ -52,7 +52,7 @@ def debrid():
         return jsonify({"status": "success", "data": {"link": "https://static.videezy.com/system/resources/previews/000/031/424/original/4k-work-in-progess-background-loop.mp4"}})
         #maintenanceLink = "{\r\n\"status\": \"success\",\"data\": {\"link\": \"https://m180.uqload.to/3rfkylnlsvw2q4drdixpvmpzaj7latuu54kcvhrlxt24vbgirjuu6gtblnmq/v.mp4|Referer=https://uqload.to/\"}}";
         
-    time_per_key = 90 / nbKeys
+    time_per_key = 120 #/ nbKeys  #90
     if now - last_request_time < time_per_key:
         formatted_last = datetime.fromtimestamp(last_request_time).strftime('%H:%M:%S')
         last_request_time += time_per_key
