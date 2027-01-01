@@ -19,7 +19,7 @@ API_KEYS = deque([
     "ZRXPPETX7GS5G58D4G2G",        # sizanic          //   12/01/2027 12:14
     "EJZ8LJTHTX3R3T4KXRJF",        # vPasteStream     //   05/01/2027 19:34
     "6GTQ4LBGFAS5MMN2E3FX",        # shansblock       //   12/01/2027 12:16
-    "88BF9J6M56BGAYMB8RJW",        # sizanicinfo      //   29/01/2027 20:29
+    "W2HZFRDRF5Z3867J8APW",        # sizanicinfo      //   29/01/2027 20:29
     "O09w4UKw82aMLPUruBu1",        # iosShanStream    //   06/09/2026 23:14
     "KXJHRAWQL755QTBTN5L8"         # clyrkakenta      //   29/01/2027 20:33 (shanbox.iza)
 ])
