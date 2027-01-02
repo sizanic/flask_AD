@@ -18,7 +18,7 @@ LOG = deque()
 API_KEYS = deque([
     "3RKTZQS5AJHXACHYL2G3",        # sizanic          //   12/01/2027 12:14
     "BD3FT4Y4EAB8WEDG8PLP",        # vPasteStream     //   05/01/2027 19:34
-    "E67Y4NC83CFEHW4FHLGT",        # shansblock       //   12/01/2027 12:16
+    "5ZFE72ZDTSHNRK6KPBLZ",        # shansblock       //   12/01/2027 12:16
     "Y9LNF2C8FW7NMCNY2SPQ",        # sizanicinfo      //   29/01/2027 20:29
     "43TS8GMBTNXKT4Z9WREN",        # iosShanStream    //   31/01/2027 18:12
     "Z4SWBKSH2TKWKGJYEKZ8"         # clyrkakenta      //   29/01/2027 20:33 (shanbox.iza)
