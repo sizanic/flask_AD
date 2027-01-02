@@ -17,11 +17,11 @@ LOG = deque()
 
 API_KEYS = deque([
     "3RKTZQS5AJHXACHYL2G3",        # sizanic          //   12/01/2027 12:14
-    "EJZ8LJTHTX3R3T4KXRJF",        # vPasteStream     //   05/01/2027 19:34
+    "BD3FT4Y4EAB8WEDG8PLP",        # vPasteStream     //   05/01/2027 19:34
     "E67Y4NC83CFEHW4FHLGT",        # shansblock       //   12/01/2027 12:16
-    "W2HZFRDRF5Z3867J8APW",        # sizanicinfo      //   29/01/2027 20:29
-    "O09w4UKw82aMLPUruBu1",        # iosShanStream    //   31/01/2027 18:12
-    "KXJHRAWQL755QTBTN5L8"         # clyrkakenta      //   29/01/2027 20:33 (shanbox.iza)
+    "Y9LNF2C8FW7NMCNY2SPQ",        # sizanicinfo      //   29/01/2027 20:29
+    "43TS8GMBTNXKT4Z9WREN",        # iosShanStream    //   31/01/2027 18:12
+    "Z4SWBKSH2TKWKGJYEKZ8"         # clyrkakenta      //   29/01/2027 20:33 (shanbox.iza)
 ])
 last_request_time = 0
 
