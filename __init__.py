@@ -52,7 +52,7 @@ def debrid():
         return jsonify({"status": "success", "data": {"link": "https://static.videezy.com/system/resources/previews/000/031/424/original/4k-work-in-progess-background-loop.mp4"}})
         #maintenanceLink = "{\r\n\"status\": \"success\",\"data\": {\"link\": \"https://m180.uqload.to/3rfkylnlsvw2q4drdixpvmpzaj7latuu54kcvhrlxt24vbgirjuu6gtblnmq/v.mp4|Referer=https://uqload.to/\"}}";
         
-    time_per_key = 120 #/ nbKeys  #90
+    time_per_key = 120 / nbKeys  #90
     if now - last_request_time < time_per_key:
         formatted_last = datetime.fromtimestamp(last_request_time).strftime('%H:%M:%S')
         last_request_time += time_per_key
